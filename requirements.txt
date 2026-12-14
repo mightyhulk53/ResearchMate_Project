@@ -1,0 +1,23 @@
+# ResearchMate - Apple Silicon (M-series) development environment
+# Install PyTorch from PyPI; on macOS, pip will select the compatible build.
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+
+# Hugging Face: datasets, tokenization, model loading and training
+transformers>=4.48.0
+datasets>=3.2.0
+accelerate>=1.2.0
+sentencepiece>=0.2.0
+evaluate>=0.4.3
+
+# Evaluation and data handling
+rouge_score>=0.1.2
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Research paper ingestion and application
+PyMuPDF>=1.25.0
+streamlit>=1.41.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
